@@ -1,7 +1,6 @@
 # ChatGPT-Tips-and-Tricks
 <p align="center">
   <img src="https://img.shields.io/badge/Tips-25_Pro_Tricks-blueviolet?style=for-the-badge&logo=openai&logoColor=white" alt="25 Pro Tips"/>
-  <img src="https://img.shields.io/badge/Words-10K+-orange?style=for-the-badge" alt="10K+ Words"/>
   <img src="https://img.shields.io/badge/Level-Beginner_to_Expert-green?style=for-the-badge" alt="All Levels"/>
   <img src="https://img.shields.io/badge/Updated-March_2026-blue?style=for-the-badge" alt="Updated"/>
 </p>
